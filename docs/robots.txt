@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kingstonfeet.com/sitemap.xml
+Sitemap: https://kingstonfeet.com/sitemap-index.xml

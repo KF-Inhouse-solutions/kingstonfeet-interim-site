@@ -1,3 +1,15 @@
+# kingstonfeet.com, live
+
+Since 16 December 2026 `docs/` holds the NEW KingstonFeet site. It is made by
+`scripts/build-github.mjs` in the `kingstonfeet-website` repository: do not edit it here,
+and do not run `build/build.py`, which would put the old stand-in site back.
+
+To go back to the old site: `git checkout before-new-site-2026-12-16 -- docs`, commit, push.
+
+---
+
+Below: the notes for the stand-in site that was live until then.
+
 # kingstonfeet interim site
 
 A temporary static stand-in for kingstonfeet.com while the old WordPress host is in maintenance mode, rebuilt from the public crawl taken on 15 October 2026 (`../kingstonfeet-old-site/2026-10-15/`).
