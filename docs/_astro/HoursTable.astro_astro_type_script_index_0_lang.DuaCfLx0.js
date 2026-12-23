@@ -1,0 +1,1 @@
+import{n as e}from"./open-now.CMfeabi5.js";var t=()=>{let t=String(e().today);document.querySelectorAll(`.hours__row`).forEach(e=>e.classList.toggle(`is-today`,e.dataset.day===t))};t(),addEventListener(`pageshow`,e=>e.persisted&&t());
